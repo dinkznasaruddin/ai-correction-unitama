@@ -23,13 +23,13 @@ Proyek tugas mata kuliah **AI Language Autocorrection** (Magister Ilmu Komputer 
 ├── src/
 │   ├── build_dataset.py   # generator dataset (seed 42)
 │   ├── rulebased.py       # baseline rule-based
-│   ├── gpt_corrector.py   # koreksi LLM (Gemini/OpenAI)
+│   ├── llm_corrector.py   # koreksi LLM (Gemini/OpenAI)
 │   ├── metrics.py         # metrik evaluasi
 │   ├── run_experiment.py  # runner eksperimen
 │   └── prototype.py       # prototipe CLI
 ├── data/                  # dataset (CSV/JSON) - di-ignore dari git
 ├── results/               # hasil eksperimen & grafik
-└── Koreksi_Artikel_Ilmiah_RuleBased_vs_GPT.ipynb
+└── Koreksi_Artikel_Ilmiah_RuleBased_vs_Gemini.ipynb
 ```
 
 ## Menjalankan

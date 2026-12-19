@@ -65,9 +65,9 @@ def main():
     src, ref = [r["source"] for r in test], [r["target"] for r in test]
     systems = {"Tanpa koreksi": lambda s: s, "Rule-Based": rule_correct}
     if a.gpt:
-        from gpt_corrector import GPTCorrector, pick_shots
+        from llm_corrector import GPTCorrector, pick_shots
         for k in a.shots:
-            g = GPTCorrector(a.model, pick_shots(train, k) if k else [], f"{a.out}/gpt_cache_{a.model}_{k}shot.json")
+            g = GPTCorrector(a.model, pick_shots(train, k) if k else [], f"{a.out}/llm_cache_{a.model}_{k}shot.json")
             label = f"LLM ({a.model}, {k}-shot)"
             systems[label] = g.correct
     res, preds = {}, {"id": [r["id"] for r in test], "source": src, "target": ref}

@@ -32,7 +32,7 @@ def pick_shots(train_rows, k=5, seed=0):
     return shots
 
 class GPTCorrector:
-    def __init__(self, model="gpt-4o-mini", shots=(), cache_path="gpt_cache.json"):
+    def __init__(self, model="gpt-4o-mini", shots=(), cache_path="llm_cache.json"):
         self.model, self.shots, self.cache_path = model, list(shots), cache_path
         self.cache = json.load(open(cache_path)) if os.path.exists(cache_path) else {}
         self._ctx = _ssl_ctx()
