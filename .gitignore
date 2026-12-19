@@ -1,0 +1,23 @@
+# data / docs / binaries (per tugas)
+*.csv
+*.docx
+*.pdf
+
+# markdown (kecuali penjelasan project)
+*.md
+!README.md
+
+# env / secrets
+.env
+.env.*
+*.env
+
+# python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# cache / local outputs (opsional)
+*.out

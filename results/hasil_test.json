@@ -1,0 +1,198 @@
+{
+ "Tanpa koreksi": {
+  "metrics": {
+   "Accuracy": 0.04666666666666667,
+   "Precision": 0.0,
+   "Recall": 0.0,
+   "F1": 0.0,
+   "F0.5": 0.0,
+   "CER": 0.020350833385354893,
+   "WER": 0.13319979969954931,
+   "TP": 0,
+   "FP": 0,
+   "FN": 241,
+   "Waktu_ms_per_kalimat": 0.00011819453599552314
+  },
+  "by_error_type": {
+   "imbuhan_di_dipisah": {
+    "n": 18,
+    "exact_match": 0.0
+   },
+   "kapitalisasi": {
+    "n": 66,
+    "exact_match": 0.0
+   },
+   "kata_mubazir": {
+    "n": 10,
+    "exact_match": 0.0
+   },
+   "leksikal_tidak_baku": {
+    "n": 29,
+    "exact_match": 0.0
+   },
+   "preposisi_digabung": {
+    "n": 5,
+    "exact_match": 0.0
+   },
+   "salah_ketik": {
+    "n": 70,
+    "exact_match": 0.0
+   },
+   "tanda_baca_spasi": {
+    "n": 44,
+    "exact_match": 0.0
+   },
+   "tanpa_kesalahan": {
+    "n": 7,
+    "exact_match": 1.0
+   }
+  }
+ },
+ "Rule-Based": {
+  "metrics": {
+   "Accuracy": 0.4533333333333333,
+   "Precision": 0.935064935064935,
+   "Recall": 0.5975103734439834,
+   "F1": 0.7291139240506328,
+   "F0.5": 0.8401400233372229,
+   "CER": 0.007303826705786878,
+   "WER": 0.04757135703555333,
+   "TP": 144,
+   "FP": 10,
+   "FN": 97,
+   "Waktu_ms_per_kalimat": 0.07337221216099958
+  },
+  "by_error_type": {
+   "imbuhan_di_dipisah": {
+    "n": 18,
+    "exact_match": 0.7777777777777778
+   },
+   "kapitalisasi": {
+    "n": 66,
+    "exact_match": 0.4696969696969697
+   },
+   "kata_mubazir": {
+    "n": 10,
+    "exact_match": 0.3
+   },
+   "leksikal_tidak_baku": {
+    "n": 29,
+    "exact_match": 0.3103448275862069
+   },
+   "preposisi_digabung": {
+    "n": 5,
+    "exact_match": 0.2
+   },
+   "salah_ketik": {
+    "n": 70,
+    "exact_match": 0.0
+   },
+   "tanda_baca_spasi": {
+    "n": 44,
+    "exact_match": 0.5909090909090909
+   },
+   "tanpa_kesalahan": {
+    "n": 7,
+    "exact_match": 1.0
+   }
+  }
+ },
+ "LLM (gemini-flash-lite-latest, 0-shot)": {
+  "metrics": {
+   "Accuracy": 0.78,
+   "Precision": 0.8991228070175439,
+   "Recall": 0.8506224066390041,
+   "F1": 0.8742004264392325,
+   "F0.5": 0.888985255854293,
+   "CER": 0.007116549097946189,
+   "WER": 0.028542814221331998,
+   "TP": 205,
+   "FP": 23,
+   "FN": 36,
+   "Waktu_ms_per_kalimat": 10387.345249215141
+  },
+  "by_error_type": {
+   "imbuhan_di_dipisah": {
+    "n": 18,
+    "exact_match": 0.6666666666666666
+   },
+   "kapitalisasi": {
+    "n": 66,
+    "exact_match": 0.7878787878787878
+   },
+   "kata_mubazir": {
+    "n": 10,
+    "exact_match": 0.6
+   },
+   "leksikal_tidak_baku": {
+    "n": 29,
+    "exact_match": 0.7586206896551724
+   },
+   "preposisi_digabung": {
+    "n": 5,
+    "exact_match": 0.8
+   },
+   "salah_ketik": {
+    "n": 70,
+    "exact_match": 0.7428571428571429
+   },
+   "tanda_baca_spasi": {
+    "n": 44,
+    "exact_match": 0.8181818181818182
+   },
+   "tanpa_kesalahan": {
+    "n": 7,
+    "exact_match": 0.8571428571428571
+   }
+  }
+ },
+ "LLM (gemini-flash-lite-latest, 5-shot)": {
+  "metrics": {
+   "Accuracy": 0.7466666666666667,
+   "Precision": 0.9045454545454545,
+   "Recall": 0.8257261410788381,
+   "F1": 0.8633405639913231,
+   "F0.5": 0.8876003568242641,
+   "CER": 0.014607653411573756,
+   "WER": 0.0385578367551327,
+   "TP": 199,
+   "FP": 21,
+   "FN": 42,
+   "Waktu_ms_per_kalimat": 11230.848228894174
+  },
+  "by_error_type": {
+   "imbuhan_di_dipisah": {
+    "n": 18,
+    "exact_match": 0.7222222222222222
+   },
+   "kapitalisasi": {
+    "n": 66,
+    "exact_match": 0.7878787878787878
+   },
+   "kata_mubazir": {
+    "n": 10,
+    "exact_match": 0.7
+   },
+   "leksikal_tidak_baku": {
+    "n": 29,
+    "exact_match": 0.7931034482758621
+   },
+   "preposisi_digabung": {
+    "n": 5,
+    "exact_match": 0.6
+   },
+   "salah_ketik": {
+    "n": 70,
+    "exact_match": 0.7142857142857143
+   },
+   "tanda_baca_spasi": {
+    "n": 44,
+    "exact_match": 0.7954545454545454
+   },
+   "tanpa_kesalahan": {
+    "n": 7,
+    "exact_match": 0.7142857142857143
+   }
+  }
+ }
+}
